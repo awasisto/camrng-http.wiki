@@ -1,1 +1,7 @@
-Welcome to the camrng-http wiki!
+#### API Documentation
+
+* [[RandBytes]]
+* [[RandBool]]
+* [[RandInt32]]
+* [[RandUniform]]
+* [[RandNormal]]
