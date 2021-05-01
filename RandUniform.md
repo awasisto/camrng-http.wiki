@@ -7,13 +7,13 @@ GET /api/randuniform
 | Name     | Type    | Description                                          |
 |----------|---------|------------------------------------------------------|
 | `length` | integer | The number of random numbers to generate. Default: 1 |
-| `min`    | number  | The minumum random number. Default: 0.0              |
-| `max`    | number  | The minumum random number. Default: 1.0              |
+| `min`    | number  | The minimum random number. Default: 0.0              |
+| `max`    | number  | The maximum random number. Default: 1.0              |
 
 ### Example
 
 ```
-curl --location --request GET 'http://192.168.1.100:8080/api/randuniform?length=10'
+curl 'http://192.168.1.100:8080/api/randuniform?length=10'
 ```
 
 #### Response
