@@ -13,7 +13,7 @@ GET /api/randnormal
 ### Example
 
 ```
-curl --location --request GET 'http://192.168.1.100:8080/api/randnormal?length=10'
+curl 'http://192.168.1.100:8080/api/randnormal?length=10'
 ```
 
 #### Response
