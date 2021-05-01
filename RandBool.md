@@ -11,7 +11,7 @@ GET /api/randbool
 ### Example
 
 ```
-curl --location --request GET 'http://192.168.1.100:8080/api/randbool?length=10'
+curl 'http://192.168.1.100:8080/api/randbool?length=10'
 ```
 
 #### Response
